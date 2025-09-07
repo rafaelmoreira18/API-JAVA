@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw:*)",
+      "Bash(where mvn)",
+      "Bash(java:*)",
+      "Read(//c/Users/Development/maven/**)",
+      "Bash(tar:*)",
+      "Bash(export PATH=~/maven/apache-maven-3.9.4/bin:$PATH)",
+      "Bash(mvn:*)",
+      "Bash(chmod:*)",
+      "Read(//c/Users/Development/**)",
+      "Bash(pkill:*)",
+      "Bash(unzip:*)",
+      "Bash(taskkill:*)",
+      "Bash(curl:*)",
+      "Bash(netstat:*)",
+      "Bash(./run-dev.sh)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
